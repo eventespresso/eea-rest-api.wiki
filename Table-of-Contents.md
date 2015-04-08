@@ -8,10 +8,10 @@ Wiki for API consumers
 - [[Permissions for endpoints, entities, and fields|Permissions for endpoints, entities, and fields]]
 
 Wiki for EE4 API Core Contributors
-- Philosophy
-- Capabilities vs Restrictions
+- [[Philosophy|Core Philosophy]]
+- [[Defining Permissions|Defining Permissions]
 
 Wiki for EE4 API Addon Developers
-- Registered Models Automatically Included
-- Registered Config Automatically Included
-- Adding Other Endpoints
+- [[Registered Models Automatically Included|Addons: Including Models]]
+- [[Registered Config Automatically Included|Addons: Including Config]]
+- [[Adding Other Endpoints|Addons: Adding Other Endpoints]]
