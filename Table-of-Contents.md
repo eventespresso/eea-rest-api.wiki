@@ -1,4 +1,5 @@
 Wiki for API consumers
+- Purpose of the API
 - Installation and Setup
 - Authentication
 - Endpoint Discovery
