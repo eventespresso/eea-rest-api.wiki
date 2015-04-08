@@ -9,7 +9,7 @@ Wiki for API consumers
 
 Wiki for EE4 API Core Contributors
 - [[Philosophy|Core Philosophy]]
-- [[Defining Permissions|Defining Permissions]
+- [[Defining Permissions|Defining Permissions]]
 
 Wiki for EE4 API Addon Developers
 - [[Registered Models Automatically Included|Addons: Including Models]]
