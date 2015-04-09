@@ -3,6 +3,7 @@ Wiki for API consumers
 - [[Installation and Setup|Installation and Setup]]
 - [Authentication - use regular WP API authentication](http://wp-api.org/guides/authentication.html)
 - [Endpoint Discovery](http://wp-api.org/guides/getting-started.html#checking-the-api-index)
+- [[Entities|Entities]]
 - [[Filtering Results|Filtering Results]]
 - [[Specifying Fields and Related Entities to Include in Results|Specifying Fields and Related Entities to Include in Results]]
 - [[Permissions for endpoints, entities, and fields|Permissions for endpoints, entities, and fields]]
