@@ -1,1 +1,0 @@
-[Check out our documentation on developer.eventespresso.com](http://developer.eventespresso.com/docs/ee4-json-rest-api-documentation/)
